@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.egg-info/
+
+# Virtual environments
+.venv/
+.venv39/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Build / logs
+*.log
+
+# Local assets you don't want to publish (comment out if needed)
+# assets/*.png
+# assets/*.gif
+
+# External sample repo & archives
+doctor_strange_circle/
+*.zip
